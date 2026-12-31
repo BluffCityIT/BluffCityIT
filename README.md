@@ -10,4 +10,4 @@ For consulting inquiries, email [help@bluffcityit.com](mailto:help@bluffcityit.c
 
 ## Projects
 
-- [Incident Response Field Guide](https://github.com/Bluff-City-IT/incident-response-field-guide)
+- [Incident Response Field Guide](https://github.com/BluffCityIT/incident-response-field-guide)
